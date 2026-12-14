@@ -1,0 +1,154 @@
+/* KafeKing – Moje permanentky. Tmavý vzhled podle Moje menu (kafeking.cz), písmo přebírá z tématu webu. */
+.kkp-wrap{
+	container-type:inline-size;
+	--kkp-text:#ffffff;--kkp-muted:#a29d96;--kkp-line:rgba(255,255,255,.14);--kkp-line-strong:rgba(255,255,255,.32);
+	--kkp-surface:rgba(255,255,255,.03);--kkp-surface-2:rgba(255,255,255,.06);--kkp-input:#141414;
+	--kkp-accent:#c9a27e;--kkp-accent-hover:#dbb894;--kkp-danger:#e08a7e;--kkp-ok:#8fbf8a;
+	color:var(--kkp-text);margin:0 0 2em;
+}
+.kkp-wrap *,.kkp-wrap *::before,.kkp-wrap *::after{box-sizing:border-box;}
+.kkp-wrap a{color:var(--kkp-accent);}
+.kkp-wrap a:hover{color:var(--kkp-accent-hover);}
+.kkp-title{font-size:2.2em;line-height:1.1;font-weight:400;margin:0 0 .3em;color:var(--kkp-text);}
+.kkp-lead{color:var(--kkp-muted);max-width:680px;margin:0 0 1.8em;line-height:1.6;}
+.kkp-hint{color:var(--kkp-muted);font-size:.9em;margin:.6em 0;line-height:1.55;}
+.kkp-label,.kkp-box legend{font-size:.78em;font-weight:600;text-transform:uppercase;letter-spacing:.2em;color:var(--kkp-text);padding:0;margin:0 0 14px;}
+.kkp-label span{color:var(--kkp-muted);letter-spacing:0;text-transform:none;font-weight:400;}
+
+/* Hlášky */
+.kkp-notice{padding:14px 18px;margin:0 0 1.4em;border:1px solid var(--kkp-line);border-left:3px solid var(--kkp-accent);background:var(--kkp-surface-2);line-height:1.6;}
+.kkp-notice-ok{border-left-color:var(--kkp-ok);}
+.kkp-notice-error{border-left-color:var(--kkp-danger);}
+
+/* Formuláře */
+.kkp-wrap input[type=text],.kkp-wrap input[type=email],.kkp-wrap input[type=number],.kkp-wrap input[type=search],.kkp-wrap textarea{
+	width:100%;min-width:0;min-height:44px;padding:10px 12px;border:1px solid var(--kkp-line);border-radius:0;
+	font:inherit;font-size:16px;background:var(--kkp-input);color:var(--kkp-text);box-shadow:none;
+}
+.kkp-wrap input:focus,.kkp-wrap textarea:focus{outline:none;border-color:var(--kkp-accent);}
+.kkp-wrap input::placeholder,.kkp-wrap textarea::placeholder{color:#6e6a64;opacity:1;}
+.kkp-box{border:0;border-top:1px solid var(--kkp-line);padding:22px 0 8px;margin:0 0 8px;background:none;min-width:0;}
+.kkp-box legend{float:left;width:100%;}
+.kkp-box legend+*{clear:both;}
+.kkp-field{display:block;margin:0 0 14px;}
+.kkp-field>span{display:block;font-size:.88em;color:var(--kkp-muted);margin-bottom:6px;}
+.kkp-field small{display:block;color:var(--kkp-muted);margin-top:6px;font-size:.85em;line-height:1.5;}
+.kkp-row3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;}
+.kkp-check{display:flex;gap:10px;align-items:flex-start;margin:0 0 12px;cursor:pointer;line-height:1.5;}
+.kkp-check input{margin-top:5px;accent-color:var(--kkp-accent);}
+.kkp-chips{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 12px;}
+.kkp-chips:empty{display:none;}
+.kkp-chip{display:inline-flex;align-items:center;gap:8px;border:1px solid var(--kkp-line-strong);padding:6px 6px 6px 14px;}
+.kkp-wrap .kkp-chip button{width:30px;height:30px;border:0;background:none;color:var(--kkp-muted);cursor:pointer;font-size:18px;padding:0;min-width:0;}
+.kkp-wrap .kkp-chip button:hover{color:var(--kkp-danger);background:none;}
+.kkp-add-row{display:flex;gap:8px;margin:0 0 18px;}
+.kkp-add-row .kkp-btn{flex:none;}
+.kkp-js .kkp-items-raw{display:none;}
+.kkp-seg{display:flex;flex-wrap:wrap;gap:10px;margin:0 0 14px;}
+.kkp-seg label{cursor:pointer;}
+.kkp-seg input{position:absolute;opacity:0;pointer-events:none;}
+.kkp-seg span{display:inline-flex;align-items:center;min-height:44px;padding:0 16px;border:1px solid var(--kkp-line-strong);}
+.kkp-seg input:checked+span{border-color:var(--kkp-accent);background:rgba(201,162,126,.18);}
+.kkp-seg input:focus-visible+span{outline:2px solid var(--kkp-accent);outline-offset:2px;}
+.kkp-days-row{display:flex !important;align-items:center;gap:10px;color:var(--kkp-text) !important;}
+.kkp-days-row input{max-width:120px;}
+.kkp-box:has(input[value=none]:checked) .kkp-days{display:none;}
+.kkp-looks{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin:0 0 14px;}
+.kkp-look{position:relative;display:block;border:1px solid var(--kkp-line);padding:10px;cursor:pointer;background:var(--kkp-surface);}
+.kkp-look input{position:absolute;opacity:0;pointer-events:none;}
+.kkp-look:has(input:checked){border-color:var(--kkp-accent);box-shadow:inset 0 0 0 1px var(--kkp-accent);}
+.kkp-look:has(input:focus-visible){outline:2px solid var(--kkp-accent);outline-offset:2px;}
+.kkp-look-swatch{display:block;height:40px;margin-bottom:8px;border:1px solid rgba(255,255,255,.1);}
+
+/* Tlačítka – verzálky s prostrkáním jako na kafeking.cz */
+.kkp-wrap .kkp-btn{
+	display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:0 20px;border:1px solid var(--kkp-text);border-radius:0;background:transparent;color:var(--kkp-text);
+	font:inherit;font-size:12px;font-weight:600;text-transform:uppercase;letter-spacing:.18em;line-height:1.2;text-decoration:none;cursor:pointer;transition:background .15s,color .15s,border-color .15s;
+}
+.kkp-wrap .kkp-btn:hover{background:var(--kkp-text);color:#0b0b0b;}
+.kkp-wrap .kkp-btn-primary{background:var(--kkp-accent);border-color:var(--kkp-accent);color:#0b0b0b;}
+.kkp-wrap .kkp-btn-primary:hover{background:var(--kkp-accent-hover);border-color:var(--kkp-accent-hover);color:#0b0b0b;}
+.kkp-wrap .kkp-btn-ghost{border-color:var(--kkp-line-strong);}
+.kkp-wrap .kkp-btn-ghost:hover{border-color:var(--kkp-text);}
+.kkp-wrap .kkp-btn-small{min-height:36px;padding:0 14px;font-size:11px;}
+.kkp-btns{display:flex;flex-wrap:wrap;gap:8px;}
+.kkp-actions{margin:16px 0 20px;}
+.kkp-wrap .kkp-link-danger{background:none;border:0;color:var(--kkp-danger);text-decoration:underline;cursor:pointer;font:inherit;font-size:.9em;padding:0;}
+
+/* Panel s odkazem pro obsluhu */
+.kkp-panel{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:28px;margin:0 0 36px;padding:24px;border:1px solid var(--kkp-line);background:var(--kkp-surface);}
+.kkp-panel-main,.kkp-panel-qr{min-width:0;}
+.kkp-url{margin:4px 0 12px;font-size:14px !important;}
+.kkp-panel-qr{display:flex;gap:20px;align-items:flex-start;}
+.kkp-panel-qr img{flex:none;background:#fff;padding:4px;}
+.kkp-panel-foot{grid-column:1/-1;border-top:1px solid var(--kkp-line);padding-top:16px;display:flex;flex-wrap:wrap;gap:14px 28px;align-items:center;justify-content:space-between;}
+.kkp-panel-foot form{margin:0;}
+.kkp-inline{display:flex;flex-wrap:wrap;gap:8px;align-items:center;}
+.kkp-inline span{color:var(--kkp-muted);font-size:.9em;}
+.kkp-inline input{max-width:260px;}
+
+/* Čísla */
+.kkp-stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:1px;background:var(--kkp-line);border:1px solid var(--kkp-line);margin:0 0 36px;}
+.kkp-stats div{background:#0b0b0b;padding:18px 20px;}
+.kkp-stats strong{display:block;font-size:2em;font-weight:400;line-height:1.1;}
+.kkp-stats span{font-size:.88em;color:var(--kkp-muted);}
+
+/* Tabulky */
+.kkp-head-row{display:flex;justify-content:space-between;align-items:flex-end;gap:16px;flex-wrap:wrap;margin:0 0 8px;}
+.kkp-head-row .kkp-label{margin:0;}
+.kkp-wrap .kkp-list{width:100%;border-collapse:collapse;margin:0 0 24px;}
+.kkp-wrap .kkp-list th{font-size:.75em;text-transform:uppercase;letter-spacing:.2em;color:var(--kkp-muted);font-weight:600;text-align:left;border-bottom:1px solid var(--kkp-line);padding:10px 12px 10px 0;}
+.kkp-wrap .kkp-list td{border-bottom:1px solid var(--kkp-line);padding:14px 12px 14px 0;vertical-align:middle;color:var(--kkp-text);}
+.kkp-wrap .kkp-list small{color:var(--kkp-muted);}
+.kkp-wrap .kkp-list tr.is-sel td{background:rgba(201,162,126,.08);}
+.kkp-wrap .kkp-list-actions{white-space:nowrap;text-align:right;}
+.kkp-state{font-size:.9em;color:var(--kkp-muted);}
+.kkp-state.is-on{color:var(--kkp-ok);}
+.kkp-code{letter-spacing:.1em;font-weight:500;}
+.kkp-bar{display:inline-block;vertical-align:middle;width:90px;height:6px;background:rgba(255,255,255,.1);margin-right:8px;}
+.kkp-bar i{display:block;height:6px;background:var(--kkp-accent);}
+
+/* Vydané karty */
+.kkp-filter{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:0 0 20px;}
+.kkp-filter input[type=search]{flex:1 1 240px;width:auto;}
+.kkp-wrap .kkp-tab{display:inline-flex;align-items:center;min-height:44px;padding:0 14px;border:1px solid var(--kkp-line-strong);color:var(--kkp-text);text-decoration:none;font-size:.95em;}
+.kkp-wrap .kkp-tab.is-on{border-color:var(--kkp-accent);background:rgba(201,162,126,.18);}
+.kkp-cards-layout{display:flex;flex-wrap:wrap;gap:32px;align-items:flex-start;}
+.kkp-cards-table{flex:999 1 460px;min-width:0;overflow-x:auto;}
+.kkp-detail{flex:1 1 300px;min-width:0;border:1px solid var(--kkp-line);background:var(--kkp-surface);padding:22px;}
+.kkp-big{font-size:2.1em;line-height:1.1;margin:6px 0 18px;}
+.kkp-big span{font-size:.45em;color:var(--kkp-muted);}
+.kkp-log{list-style:none;margin:0 0 16px;padding:0;}
+.kkp-log li{display:flex;justify-content:space-between;gap:12px;padding:10px 0;border-bottom:1px solid var(--kkp-line);font-size:.95em;}
+.kkp-log small{display:block;color:var(--kkp-muted);font-size:.85em;}
+.kkp-log time{color:var(--kkp-muted);font-size:.85em;white-space:nowrap;}
+.kkp-more{margin:0 0 10px;}
+.kkp-more summary{cursor:pointer;color:var(--kkp-accent);padding:6px 0;}
+.kkp-more form{margin:10px 0 6px;}
+
+/* Editor: dva sloupce + náhled karty */
+.kkp-cols{display:grid;grid-template-columns:minmax(0,1fr);gap:36px;align-items:start;}
+@container (min-width:860px){
+	.kkp-cols{grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);}
+	.kkp-col-preview{position:sticky;top:24px;}
+}
+.kkp-col-preview .kkp-label{margin-top:22px;}
+.kkp-card{aspect-ratio:1.586;max-width:460px;padding:26px;display:flex;flex-direction:column;justify-content:space-between;box-shadow:0 20px 50px rgba(0,0,0,.5);border-radius:14px;}
+.kkp-card-top,.kkp-card-bottom{display:flex;justify-content:space-between;gap:12px;}
+.kkp-card-bottom{align-items:flex-end;}
+.kkp-card-cafe{font-size:12px;letter-spacing:.3em;font-weight:600;text-transform:uppercase;}
+.kkp-card-name{font-size:1.6em;line-height:1.1;margin-top:6px;}
+.kkp-card-qr{background:#fff;padding:3px;flex:none;}
+.kkp-card-small{opacity:.7;font-size:.85em;}
+.kkp-card-code{font-size:1.2em;letter-spacing:.12em;font-weight:500;}
+.kkp-right{text-align:right;}
+.kkp-dots{display:flex;flex-wrap:wrap;gap:6px;}
+.kkp-dots i{width:20px;height:20px;border-radius:50%;border:1.5px solid currentColor;}
+.kkp-dots i.is-full{background:currentColor;}
+@container (max-width:560px){
+	.kkp-row3{grid-template-columns:repeat(2,minmax(0,1fr));}
+	.kkp-looks{grid-template-columns:repeat(2,minmax(0,1fr));}
+	.kkp-card{padding:18px;}
+	.kkp-dots i{width:14px;height:14px;}
+}
+.kkp-nowrap{white-space:nowrap;}
