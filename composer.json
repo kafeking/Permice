@@ -1,0 +1,8 @@
+{
+  "name": "kafeking/permanentky",
+  "require": {
+    "php": ">=7.4",
+    "chillerlan/php-qrcode": "^5.0"
+  },
+  "config": { "platform": { "php": "7.4.33" }, "optimize-autoloader": true }
+}
